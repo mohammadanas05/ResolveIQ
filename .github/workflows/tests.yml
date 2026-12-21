@@ -25,5 +25,5 @@ jobs:
           pip install fastapi uvicorn sqlalchemy "psycopg[binary]" pytest httpx
 
       - name: Run automated tests
-        working-directory: backend
+        working-directory: ResolveIQ/backend
         run: python -m pytest -v
